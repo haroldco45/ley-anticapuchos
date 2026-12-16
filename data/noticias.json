@@ -1,7 +1,12 @@
 {
-  "actualizado": "2026-12-15T01:20:46-05:00",
+  "actualizado": "2026-12-15T21:33:42-05:00",
   "fuente": "Google Noticias y YouTube (robot cada 30 min)",
   "fotos": [
+    {
+      "src": "https://www.semana.com/resizer/v2/2W74LP24DZDBTPALCZ3URKAY74.jpeg?auth=4258b9dd5f643f95f6fc9dd64ad32ff54487b0041d4028f9ca5101c21fc92285&smart=true&quality=75&width=1280&height=720",
+      "medio": "Revista Semana",
+      "url": "https://www.semana.com/confidenciales/articulo/jaime-arizabaleta-celebra-ruptura-de-relaciones-con-cuba-y-nicaragua-tras-su-solicitud-al-gobierno/202617/"
+    },
     {
       "src": "https://www.bing.com/th?id=ONUT.bsPbu6DYV2mh8BhewcvyRQ&pid=News&w=1200&h=675&c=7",
       "medio": "lalenguacaribe",
@@ -36,208 +41,220 @@
       "src": "https://www.infobae.com/resizer/v2/GXWQDICDXNHZDHKDNYINW4FPWQ.png?auth=0893d34f0a2b9f6ea5855a464acd87ff4bbb636f0043a9936be6269cf26b9487&smart=true&width=1024&height=512&quality=85",
       "medio": "Infobae",
       "url": "https://www.infobae.com/colombia/2026/12/02/congresista-jaime-arizabaleta-critico-a-la-senadora-del-pacto-historico-isabel-zuleta-y-la-comparo-con-el-chavo-del-8-al-cabo-que-ni-queria/"
-    },
-    {
-      "src": "https://media.lalenguacaribe.co/2026/12/01203559/WEB-YUNELIS-2026-12-01T153554.377.png",
-      "medio": "lalenguacaribe",
-      "url": "https://lalenguacaribe.co/2026/actualidad/politica/el-congresista-jaime-arizabaleta-arremete-contra-el-pretismo-y-asegura-que-estan-como-el-chavo-del-8-al-cabo-que-ni-queria/"
     }
   ],
   "videos": [
     {
-      "id": "4qii4f65FXk",
-      "titulo": "EN VIVO: Ley Anticapuchos: Así Sancionarán a Quienes Delinquen Bajo el Anonimato en Protestas",
-      "canal": "Armando Gamboa News",
-      "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/4qii4f65FXk/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "RxW_PoaDjp0",
-      "titulo": "DURO CHOQUE entre Alfredo Mondragón y Jaime Arizabaleta por la \"Ley Anticapuchos\" | Julio Sánchez",
-      "canal": "Julio Sánchez Cristo",
-      "hace": "hace 4 m",
-      "imagen": "https://i.ytimg.com/vi/RxW_PoaDjp0/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "1lltcF6qbzU",
-      "titulo": "Proyecto de Ley  Protestas, Vandalismo y Sanciones Penales #leyanticapuchos #protesta #Arizabaleta",
-      "canal": "EL PROPIO JERRY ",
-      "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/1lltcF6qbzU/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "ScDt-0tAN3Q",
-      "titulo": "Jaime Arizabaleta PIDE sentido de urgencia para la ley anticapuchos | LEYES PA LA GENTE",
-      "canal": "RevistaSemana",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/ScDt-0tAN3Q/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "jPCfbqH1WE8",
-      "titulo": "La ley Anticapuchos de Arizabaleta.",
-      "canal": "El martillo de chaski",
-      "hace": "hace 2 m",
-      "imagen": "https://i.ytimg.com/vi/jPCfbqH1WE8/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "i7bowNP0bkU",
-      "titulo": "¿Cárcel por taparse la cara en las protestas? Ley ANTICAPUCHOS en COLOMBIA",
-      "canal": "DNews",
-      "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/i7bowNP0bkU/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:46.455Z"
-    },
-    {
-      "id": "bXmR9Kfki8s",
-      "titulo": "¡LEY ANTI-CAPUCHOS! Entrevista al Representante Jaime Arizabaleta. (PARTE 1)",
+      "id": "4UpVhvSjIyk",
+      "titulo": "LEY ANTI-CAPUCHOS! Entrevista a los Representantes Arizabaleta y Briceño (PARTE 2)",
       "canal": "Munir Cardenas ",
       "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/bXmR9Kfki8s/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
+      "imagen": "https://i.ytimg.com/vi/4UpVhvSjIyk/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
     },
     {
-      "id": "AIeSo0VZv6c",
-      "titulo": "El representante Jaime Arizabaleta protagonizó un fuerte discurso durante una sesión del Congreso.",
-      "canal": "Nación Costeña",
+      "id": "o1bMuX-G2JE",
+      "titulo": "Jaime Arizabaleta denuncia amenazas del ELN por impulsar la  ‘Ley Anticapuchos’ | Dos Puntos",
+      "canal": "Caracol Radio",
       "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/AIeSo0VZv6c/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
+      "imagen": "https://i.ytimg.com/vi/o1bMuX-G2JE/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
     },
     {
-      "id": "bNovUxMzrSA",
-      "titulo": "Jaime Arizabaleta. Candidato Cámara de Representantes",
-      "canal": "AD NOTICIAS",
-      "hace": "hace 9 m",
-      "imagen": "https://i.ytimg.com/vi/bNovUxMzrSA/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "SDFeJ20LC4s",
-      "titulo": "Representante JAIME ARIZABALETA",
-      "canal": "Efraín Alberto Restan hincapie",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/SDFeJ20LC4s/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "ORum_zGQIlc",
-      "titulo": "¡Jaime Arizabaleta encara al Pacto Histórico por hablar de «montaje» tras atentado contra Abelardo!",
-      "canal": "Canta Vallenato",
-      "hace": "hace 1 día",
-      "imagen": "https://i.ytimg.com/vi/ORum_zGQIlc/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "OS2SQfkdOsE",
-      "titulo": "¡Estalla Polémica en el Congreso! Jaime Arizabaleta responde fuertemente al izquierdoso de Mondragón",
-      "canal": "La Capital Vallenata y En La Rumba Miami",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/OS2SQfkdOsE/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "3tS1391zoIs",
-      "titulo": "Jaime Arizabaleta cuenta qué ocurrió durante su discusión con José Jaime Uscátegui…",
-      "canal": "Santiago Vélez",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/3tS1391zoIs/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "7Ti2-mn9s5Q",
-      "titulo": "¡Arizabaleta encara al Pacto! «No se han solidarizado con Abelardo» #Noticias #Shorts",
-      "canal": "Pulso Noticias",
-      "hace": "hace 3 días",
-      "imagen": "https://i.ytimg.com/vi/7Ti2-mn9s5Q/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "av1n8MbuxUw",
-      "titulo": "JAIME ARIZABALETA REPRESENTANTE CAMARA VALLE DEL CAUCA POR CENTRO DEMOCRÁTICO",
-      "canal": "INNATO EC",
-      "hace": "hace 4 m",
-      "imagen": "https://i.ytimg.com/vi/av1n8MbuxUw/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "9oPMTXGFdY0",
-      "titulo": "Jaime Arizabaleta aclara pelea con Uscátegui: “Es una discusión normal”",
-      "canal": "Diario Digital LARAZONCO",
-      "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/9oPMTXGFdY0/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "OeS_Q_SyXMo",
-      "titulo": "🔥¿MONTAJE? Arizabaleta encara al Pacto en la Cámara",
-      "canal": "Dr. Alex | DERECHO · POLÍTICA · TENDENCIAS",
-      "hace": "hace 3 días",
-      "imagen": "https://i.ytimg.com/vi/OeS_Q_SyXMo/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.913Z"
-    },
-    {
-      "id": "qLu-oTsoSCc",
-      "titulo": "LEY ANTICAPUCHOS A DEBATE, PALAZO AL PETRISMO",
-      "canal": "No gire a la izquierda ",
+      "id": "cxPZsyRT4iE",
+      "titulo": "“Con la ley anticapuchos quien oculte su rostro para hacer vandalismo pagará hasta 8 años de cárcel”",
+      "canal": "Diego Martinez Lloreda",
       "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/qLu-oTsoSCc/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
+      "imagen": "https://i.ytimg.com/vi/cxPZsyRT4iE/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
     },
     {
-      "id": "UrxH3M2mmqk",
-      "titulo": "EN VIVO: Ley Anticapuchos: Así Sancionarán a Quienes Delinquen Bajo el Anonimato en Protestas",
-      "canal": "El Diario Noticias",
-      "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/UrxH3M2mmqk/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
-    },
-    {
-      "id": "5ESlXLY9A5A",
-      "titulo": "Ley anticapuchos llegará al congreso",
-      "canal": "Diario Digital LARAZONCO",
-      "hace": "hace 4 m",
-      "imagen": "https://i.ytimg.com/vi/5ESlXLY9A5A/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
-    },
-    {
-      "id": "vibTWH3u1xs",
-      "titulo": "Nueva Ley Anticapuchos  ¿Cuándo Entra en Vigor  #leyanticapuchos #protesta #Arizabaleta",
+      "id": "fK_6Nn9hdts",
+      "titulo": "Ley Anti Capuchas  Nueva Pena por Vandalismo en Protestas #leyanticapuchos #protesta #Arizabaleta",
       "canal": "EL PROPIO JERRY ",
       "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/vibTWH3u1xs/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
+      "imagen": "https://i.ytimg.com/vi/fK_6Nn9hdts/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
     },
     {
-      "id": "aQmX6MZIl34",
-      "titulo": "Desenmascara a los encapuchados! El Proyecto de Ley «Anticapuchos» :   Jaime Arizabaleta",
-      "canal": "La Hora de La Verdad",
-      "hace": "hace 3 m",
-      "imagen": "https://i.ytimg.com/vi/aQmX6MZIl34/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
-    },
-    {
-      "id": "twtU3hIV30c",
-      "titulo": "AVANZA LA LEY ANTICAPUCHOS: APROBADA EN PRIMER DEBATE",
-      "canal": "VÉRTICE NOTICIAS",
+      "id": "kmB-khR5RFk",
+      "titulo": "¡“Quien defiende una causa justa no se esconde”! Arizabaleta confronta a encapuchados",
+      "canal": "Canta Vallenato",
       "hace": "hace 1 m",
-      "imagen": "https://i.ytimg.com/vi/twtU3hIV30c/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
+      "imagen": "https://i.ytimg.com/vi/kmB-khR5RFk/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
     },
     {
-      "id": "0Jlzoi_W31k",
-      "titulo": "La ley anticapuchos ¿Qué prohibe realmente?",
-      "canal": "La Pedagógica Radio",
+      "id": "q9NwLz4Uhhs",
+      "titulo": "ANTICAPUCHAS EN EL CONGRESO! | \"Una causa justa no necesita capucha\": Jaime Arizabaleta",
+      "canal": "News Global FC",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/q9NwLz4Uhhs/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
+    },
+    {
+      "id": "RgH0CzE31Zc",
+      "titulo": "“¡Sacaron a los encapuchados!”: Arizabaleta celebra a estudiantes y pide aprobar su ley",
+      "canal": "Canta Vallenato",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/RgH0CzE31Zc/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.963Z"
+    },
+    {
+      "id": "SztGj3aXlHw",
+      "titulo": "Representante a la cámara JAIME ARIZABALETA",
+      "canal": "Efraín Alberto Restan hincapie",
       "hace": "hace 3 sem.",
-      "imagen": "https://i.ytimg.com/vi/0Jlzoi_W31k/hqdefault.jpg",
-      "visto": "2026-12-15T06:20:45.293Z"
+      "imagen": "https://i.ytimg.com/vi/SztGj3aXlHw/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "yO-wixgZSOo",
+      "titulo": "Propuestas de Jaime Arizabaleta, candidato a la Cámara de Representantes.",
+      "canal": "Jaime Arizabaleta",
+      "hace": "hace 9 m",
+      "imagen": "https://i.ytimg.com/vi/yO-wixgZSOo/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "P3kLcIWBuyI",
+      "titulo": "😱 ¡IMPACTANTES IMÁGENES! Arizabaleta puso un ejemplo en el Congreso que nadie esperaba",
+      "canal": "Dr. Alex | DERECHO · POLÍTICA · TENDENCIAS",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/P3kLcIWBuyI/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "Q4zytGy9EAk",
+      "titulo": "Representante JAIME ARIZABALETA hace una invitación de diálogo a Cathy Juvinao",
+      "canal": "RevistaSemana",
+      "hace": "hace 2 m",
+      "imagen": "https://i.ytimg.com/vi/Q4zytGy9EAk/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "vpPex2TAti0",
+      "titulo": "¡“Hipócritas”! Jaime Arizabaleta responde a Carrascal y arremete contra la izquierda en pleno debate",
+      "canal": "Canta Vallenato",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/vpPex2TAti0/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "xRJ91galwnw",
+      "titulo": "Arizabaleta y Briceño cuestionan al Pacto Histórico por el quórum del debate sobre el subsidio",
+      "canal": "Canta Vallenato",
+      "hace": "hace 2 sem.",
+      "imagen": "https://i.ytimg.com/vi/xRJ91galwnw/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "cLtrUMncnqk",
+      "titulo": "Incomodando a Jaime Arizabaleta! El congresista revela la petrista más bonita y habla de infidelidad",
+      "canal": "La Capital Vallenata y En La Rumba Miami",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/cLtrUMncnqk/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "jpY3f4jTCpg",
+      "titulo": "🚨MENTIROSO! no presto servicio militar, Debate Alfredo Mondragón VS Jaime Arizabaleta",
+      "canal": "Colombia Sí ",
+      "hace": "hace 9 m",
+      "imagen": "https://i.ytimg.com/vi/jpY3f4jTCpg/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:42.393Z"
+    },
+    {
+      "id": "dc__q4MmwY4",
+      "titulo": "¡LEY ANTICAPUCHOS: PRIMER GOLPE EN EL CONGRESO!",
+      "canal": "Munir Cardenas ",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/dc__q4MmwY4/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "b5Oh7V6BSL8",
+      "titulo": "Dura pelea por la ley anticapuchos: críticas al proyecto por posible criminalización de la protesta",
+      "canal": "Blu Radio",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/b5Oh7V6BSL8/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "T0qltex20SQ",
+      "titulo": "EN VIVO: Ley Anticapuchos: Así Sancionarán a Quienes Delinquen Bajo el Anonimato en Protestas",
+      "canal": "La Gran Curiosidad  ",
+      "hace": "hace 3 m",
+      "imagen": "https://i.ytimg.com/vi/T0qltex20SQ/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "CCbvYifyy9U",
+      "titulo": "EN VIVO: Ley Anticapuchos: Así Sancionarán a Quienes Delinquen Bajo el Anonimato en Protestas",
+      "canal": "Mundo Noticias",
+      "hace": "hace 2 m",
+      "imagen": "https://i.ytimg.com/vi/CCbvYifyy9U/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "T2alZfszFQ0",
+      "titulo": "APRUEBAN LEY ANTICAPUCHOS EN PRIMER DEBATE",
+      "canal": "No gire a la izquierda ",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/T2alZfszFQ0/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "vGksGgBhkuY",
+      "titulo": "🚨 ¡DEBATE PICADO EN EL CONGRESO! Arranca discusión de la Ley Anticapuchos con pedidos de archivo 🏛️",
+      "canal": "EL RADAR DIARIO DIGITAL En el sitio de la noticia",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/vGksGgBhkuY/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "yYrOJ4BUMYg",
+      "titulo": "Se viene la ley anti capuchos, se acabó el desorden de los MAMERTOS de Petro #politica #noticia",
+      "canal": "No gire a la izquierda ",
+      "hace": "hace 4 m",
+      "imagen": "https://i.ytimg.com/vi/yYrOJ4BUMYg/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "DbwAdEWGRBQ",
+      "titulo": "Jaime Arizabaleta PIDE sentido de urgencia para la ley anticapuchos",
+      "canal": "RevistaSemana",
+      "hace": "hace 2 m",
+      "imagen": "https://i.ytimg.com/vi/DbwAdEWGRBQ/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
+    },
+    {
+      "id": "P_S8BqWm14U",
+      "titulo": "Comisión Primera de la Cámara aprueba ponencia positiva del proyecto de Ley Anticapuchos ⚖️",
+      "canal": "BAJO LA LUPA NOTICIAS",
+      "hace": "hace 1 m",
+      "imagen": "https://i.ytimg.com/vi/P_S8BqWm14U/hqdefault.jpg",
+      "visto": "2026-12-16T02:33:41.848Z"
     }
   ],
   "noticias": [
+    {
+      "titulo": "Jaime Arizabaleta celebra ruptura de relaciones con Cuba y Nicaragua tras su solicitud al Gobierno",
+      "medio": "Revista Semana",
+      "fecha": "2026-12-15T15:05:34.000Z",
+      "url": "https://www.semana.com/confidenciales/articulo/jaime-arizabaleta-celebra-ruptura-de-relaciones-con-cuba-y-nicaragua-tras-su-solicitud-al-gobierno/202617/",
+      "imagen": "https://www.semana.com/resizer/v2/2W74LP24DZDBTPALCZ3URKAY74.jpeg?auth=4258b9dd5f643f95f6fc9dd64ad32ff54487b0041d4028f9ca5101c21fc92285&smart=true&quality=75&width=1280&height=720",
+      "tema": "arizabaleta",
+      "hd": true
+    },
+    {
+      "titulo": "Jaime Arizabaleta se pronuncia sobre las relaciones diplomáticas con Cuba",
+      "medio": "Infobae",
+      "fecha": "2026-12-15T13:17:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdFNUQndxdXBkRzJYS1ZLc3FWMW9MdC1NNFBkV1doalRiMnRLeDE1VkJUNHktRUlRN1lSRzJBb2xRSlFOQi1vQ2lsQ3BWekNnSEl5Z2xnQXRGa3BLcVhocnV5QzUyZVFONXZfcUQ3ZnItUXlxSDZWSjNVWkZwQ0g4WTVXenZFMEhTdjhHTGxXSEstWS1aTmV3ZGN6Vjl5RlRtUnV1M1VvWHlINHdTc2gxb21Kc3p6b3RHQXlmMFlFNA?oc=5",
+      "imagen": "",
+      "tema": "arizabaleta"
+    },
     {
       "titulo": "&#191;Por qu&#233; callan? Arizabaleta arremete contra Petro y el Pacto Hist&#243;rico por no rechazar el atentado contra De La Espriella en Pasto",
       "medio": "lalenguacaribe",
@@ -384,6 +401,14 @@
       "imagen": "https://larazon.co/wp-content/uploads/2026/09/PORTADAS-LUZ-14-1024x713.png",
       "tema": "arizabaleta",
       "hd": true
+    },
+    {
+      "titulo": "Lo que hay detrás de la petición de aplazar de nuevo indagatoria a Gloria Arizabaleta en la Corte: ¿pueden pedir detención preventiva?",
+      "medio": "El Tiempo",
+      "fecha": "2026-11-24T08:00:00.000Z",
+      "url": "https://www.eltiempo.com/unidad-investigativa/lo-que-hay-detras-de-la-peticion-de-aplazar-de-nuevo-indagatoria-a-gloria-arizabaleta-en-la-corte-pueden-pedir-detencion-preventiva-3603531",
+      "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b055c609ca60.r_d.312-283-0.png",
+      "tema": "arizabaleta"
     },
     {
       "titulo": "Por qu&#233; se aplaz&#243; la indagatoria de la exrepresentante Gloria Arizabaleta, imputada por tratar de suspender de su cargo a Gustavo Petro: podr&#237;a hablar de la campa&#241;a ...",
@@ -1079,33 +1104,6 @@
       "fecha": "2026-11-04T12:03:00.000Z",
       "url": "https://www.elespectador.com/politica/ley-anticapuchos-pasa-primer-debate-en-camara-de-representantes/",
       "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/GNXSWTN3SRCFPBXR6CQEGHA33Q.JPG?quality=60&w=1024&resize=1200,630",
-      "tema": "proyecto",
-      "hd": true
-    },
-    {
-      "titulo": "Ley anticapuchos avanza en debate para sancionar vandalismo",
-      "medio": "estrelladigital.com.co",
-      "fecha": "2026-11-04T11:53:00.000Z",
-      "url": "https://estrelladigital.com.co/politica/ley-anticapuchos-debate-vandalismo/",
-      "imagen": "https://estrelladigital.com.co/wp-content/uploads/2026/11/ley-anticapuchos-debate-vandalismo.webp",
-      "tema": "proyecto",
-      "hd": true
-    },
-    {
-      "titulo": "Avanza en la C&#225;mara de Representantes la Ley Anticapuchos para restringir los desmanes en las protestas en Colombia: en qu&#233; consiste el proyecto",
-      "medio": "Infobae",
-      "fecha": "2026-11-04T11:03:00.000Z",
-      "url": "https://www.infobae.com/colombia/2026/11/04/avanza-en-la-camara-de-representantes-ley-anticapuchos-en-que-consiste-el-proyecto/",
-      "imagen": "https://www.infobae.com/resizer/v2/BSFYVVVTJZFW3EOR32BZCFAF7A.jpg?auth=eba4a58418e5b99f12df5de5c914c2945ffb96024e1e9010f493a2c5491ad077&smart=true&width=1024&height=512&quality=85",
-      "tema": "proyecto",
-      "hd": true
-    },
-    {
-      "titulo": "Ley anticapuchos avanza en la C&#225;mara: aprobada en primer debate por 21 votos a 4",
-      "medio": "cwmas",
-      "fecha": "2026-11-04T08:38:00.000Z",
-      "url": "https://cwmas.com.co/poder/2026/11/04/ley-anticapuchos-primer-debate-camara/",
-      "imagen": "https://cwmas.com.co/wp-content/uploads/2026/11/ley-anticapuchos-primer-debate-comision-primera-camara-v2.jpg",
       "tema": "proyecto",
       "hd": true
     }
